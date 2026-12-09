@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Alexander Zhdanov — Computer Vision, Robotics & ML Systems Engineer" width="100%" />
+</p>
+
 # Hi there, I'm Alexander Zhdanov (Jdanoff) 👋
 
 **Computer Vision, Robotics & ML Infrastructure Engineer**  
